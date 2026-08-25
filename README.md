@@ -9,7 +9,7 @@
 [![PostgreSQL](https://img.shields.io/badge/Neon-PostgreSQL-00E599?style=flat-square&logo=postgresql&logoColor=white)](https://neon.tech/)
 
 <p align="center">
-  <img src="public/assets/main.png" alt="StudyBuddy landing page" width="920" />
+  <img src="assets/main.png" alt="StudyBuddy landing page" width="920" />
 </p>
 
 <p align="center">
@@ -34,21 +34,21 @@ Live: [study-buddy-pi-rust.vercel.app](https://study-buddy-pi-rust.vercel.app/)
 
 <table>
   <tr>
-    <td width="50%"><img src="public/assets/dash.png" alt="Dashboard" /><br/><sub>Dashboard — usage summary and feature hub</sub></td>
-    <td width="50%"><img src="public/assets/chat.png" alt="AI chat" /><br/><sub>AI tutor chat — streaming, markdown, LaTeX</sub></td>
+    <td width="50%"><img src="assets/dash.png" alt="Dashboard" /><br/><sub>Dashboard — usage summary and feature hub</sub></td>
+    <td width="50%"><img src="assets/chat.png" alt="AI chat" /><br/><sub>AI tutor chat — streaming, markdown, LaTeX</sub></td>
   </tr>
   <tr>
-    <td><img src="public/assets/notesgen.png" alt="Notes generator" /><br/><sub>Notes generator — files, OCR, structured output</sub></td>
-    <td><img src="public/assets/planner.png" alt="Study planner" /><br/><sub>Study planner — goals, timers, progress</sub></td>
+    <td><img src="assets/notesgen.png" alt="Notes generator" /><br/><sub>Notes generator — files, OCR, structured output</sub></td>
+    <td><img src="assets/planner.png" alt="Study planner" /><br/><sub>Study planner — goals, timers, progress</sub></td>
   </tr>
   <tr>
-    <td><img src="public/assets/summarizer.png" alt="Notes summarizer" /><br/><sub>Notes summarizer — PDF / DOCX / text</sub></td>
-    <td><img src="public/assets/visuals.png" alt="Visuals generator" /><br/><sub>Visuals generator — Mermaid, charts, export</sub></td>
+    <td><img src="assets/summarizer.png" alt="Notes summarizer" /><br/><sub>Notes summarizer — PDF / DOCX / text</sub></td>
+    <td><img src="assets/visuals.png" alt="Visuals generator" /><br/><sub>Visuals generator — Mermaid, charts, export</sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="public/assets/features.png" alt="Feature overview" width="920" />
+  <img src="assets/features.png" alt="Feature overview" width="920" />
   <br/>
   <sub>Feature overview</sub>
 </p>
